@@ -1,0 +1,10 @@
+BRANS-DICKE VS ΛCDM ANALYSIS
+Generated: 2025-10-06 18:29:14
+
+Fit Results:
+- Optimal ω = 766.0
+- χ²_BD = 11392.536
+- χ²_ΛCDM = 11392.358
+- Δχ² = -0.179
+
+Conclusion: Brans-Dicke provides comparable fit to supernova data.

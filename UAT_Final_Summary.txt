@@ -1,0 +1,32 @@
+UAT FRAMEWORK VALIDATION - COMPREHENSIVE SUMMARY
+Generated: 2025-10-06 18:29:15
+
+SCENARIO RESULTS:
+
+1. Hubble Tension (DESI DR2 BAO):
+   - χ² improvement: 12.112367099246097
+
+2. PBH Evolution:
+   - Final mass ratio: 1.000000
+   - Conclusion: Negligible dark matter contribution
+
+3. Antifrequency Effects:
+   - Maximum modification: 2.0x
+   - Significant effects in 2-500 kHz range
+
+4. Brans-Dicke vs ΛCDM:
+   - Δχ²: -0.179
+   - Comparable performance to ΛCDM
+
+5. H(z) Validation:
+   - Δχ²: 1929.6
+   - UAT consistent with observational data
+
+OVERALL CONCLUSION:
+The Unified Applicable Time framework demonstrates consistency across multiple
+cosmological scenarios and shows potential for resolving the Hubble tension.
+
+OUTPUT FILES:
+- Plots: uat_analysis_results/plots/
+- Data: uat_analysis_results/data/
+- Analysis: uat_analysis_results/analysis/

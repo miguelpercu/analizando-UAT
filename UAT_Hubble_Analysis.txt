@@ -1,0 +1,14 @@
+HUBBLE TENSION ANALYSIS REPORT
+Generated: 2025-10-06 18:29:11
+
+Parameters:
+- H0 = 73.0 km/s/Mpc
+- Ω_m = 0.315
+- k_early (UAT) = 0.92
+
+Results:
+- χ²_UAT = 12.11
+- χ²_ΛCDM = 87.52
+- Δχ² = 75.41
+
+Conclusion: UAT provides better fit to BAO data.

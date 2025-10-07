@@ -1,0 +1,9 @@
+H(Z) VALIDATION ANALYSIS
+Generated: 2025-10-06 18:29:15
+
+Fit Results:
+- χ²_UAT = 3453.9
+- χ²_ΛCDM = 5383.5
+- Δχ² = 1929.6
+
+Conclusion: UAT model shows better performance.
